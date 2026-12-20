@@ -1,0 +1,23 @@
+company_name;country;city;latitude;longitude;pillar;status;key_technology;adapted_financing;maturity_stage;short_description;seabed_mapping
+Blueye Robotics;Norway;Trondheim;63.43;10.40;Robots & drones;Scale-up;ROV compacts grand public et pro;Growth Equity;Growth;Drones sous-marins d'inspection légers;Non
+Ocean Infinity;United Kingdom;Southampton;50.90;-1.40;Robots & drones;Scale-up;Flotte de navires et robots autonomes (Armada);Growth Equity;Growth;Opérateur de robotique marine et de levés bathymétriques;Oui
+Seatools;Netherlands;Emmen;52.78;6.90;Robots & drones;ETI non cotée;Outils et systèmes pour ROV;Private Equity (Capital-développement);Mature;Équipements pour ROV de travail;Non
+Hydromea;Switzerland;Ecublens;46.52;6.56;Robots & drones;Scale-up;Communication optique sans fil sous-marine;Growth Equity;Growth;Robots et modems optiques sous-marins;Non
+Forssea Robotics;France;Brest;48.39;-4.49;Robots & drones;Start-up;ROV et drones d'inspection;Obligations Convertibles;Early;Robotique sous-marine d'inspection;Non
+Seaber;France;Lorient;47.75;-3.37;Robots & drones;Start-up;Micro-AUV compacts déployables en essaim;Private Equity (Capital-développement);Early;Micro-drones sous-marins pour accélérer les levés océanographiques;Oui
+Nortek;Norway;Rud;59.93;10.52;Capteurs & données;ETI non cotée;Courantomètres acoustiques (Doppler);Private Equity (Capital-développement);Mature;Instruments de mesure acoustique des océans;Oui
+Sonardyne;United Kingdom;Yateley;51.34;-0.83;Capteurs & données;ETI non cotée;Positionnement et communication acoustiques;Private Equity (Capital-développement);Mature;Acoustique sous-marine pour l'offshore;Non
+EvoLogics;Germany;Berlin;52.52;13.40;Capteurs & données;ETI non cotée;Modems acoustiques, bio-inspirés;Obligations Convertibles;Growth;Communication sous-marine;Non
+RTSYS;France;Caudan;47.80;-3.34;Capteurs & données;ETI non cotée;Sonars et petits AUV;Obligations Convertibles;Growth;Systèmes acoustiques et AUV de cartographie;Oui
+Subsea Tech;France;Marseille;43.30;5.37;Capteurs & données;ETI non cotée;Acoustique sous-marine, USV et positionnement;Obligations Convertibles;Growth;Équipements acoustiques et drones de surface;Oui
+Valeport;United Kingdom;Totnes;50.43;-3.69;Capteurs & données;ETI non cotée;Instruments hydrographiques et océanographiques;Private Equity (Capital-développement);Mature;Capteurs bathymétriques (vitesse du son, marée, courant);Oui
+XOCEAN;Ireland;Greenore;54.03;-6.13;Capteurs & données;Scale-up;Drones de surface sans équipage (USV) pour bathymétrie;Growth Equity;Growth;Collecte de données océaniques et cartographie Data-as-a-Service;Oui
+EOMAP;Germany;Seefeld;48.03;11.21;Capteurs & données;ETI non cotée;Bathymétrie dérivée par satellite (SDB);Obligations Convertibles;Growth;Cartographie rapide des eaux peu profondes (0–30 m) par satellite;Oui
+Alseamar;France;Rousset;43.48;5.62;Capteurs & données;ETI non cotée;Planeurs sous-marins longue endurance (SeaExplorer);Private Equity (Capital-développement);Mature;Collecte de données et cartographie autonome grande profondeur;Oui
+CorPower Ocean;Sweden;Stockholm;59.33;18.07;Infrastructures marines;Scale-up;Bouée houlomotrice;Growth Equity;Growth;Énergie des vagues;Non
+Minesto;Sweden;Gothenburg;57.71;11.97;Infrastructures marines;Small Cap cotée;Cerf-volant sous-marin pour courants marins;Obligations Convertibles;Growth;Énergie marémotrice (Nasdaq First North);Non
+Orbital Marine Power;United Kingdom;Kirkwall;58.98;-2.96;Infrastructures marines;Scale-up;Hydrolienne flottante;Dette Privée;Growth;Énergie des courants de marée;Non
+Ocean Grazer;Netherlands;Groningen;53.22;6.57;Infrastructures marines;Start-up;Stockage d'énergie au fond de la mer;Growth Equity;Early;Batterie sous-marine;Non
+XLCC;United Kingdom;Hunterston;55.72;-4.90;Infrastructures marines;Scale-up;Fabrication de câbles HVDC;Dette d'Infrastructure;Early;Usine de câbles haute tension sous-marins;Non
+JDR Cables;United Kingdom;Hartlepool;54.69;-1.21;Infrastructures marines;ETI non cotée;Câbles dynamiques et ombilicaux offshore;Dette d'Infrastructure;Mature;Câbles pour éolien flottant et offshore;Non
+Alcatel Submarine Networks;France;Nozay;48.68;2.25;Infrastructures marines;ETI non cotée;Câbles télécoms sous-marins, pose;Dette d'Infrastructure;Mature;Fabricant et poseur de câbles télécoms;Non

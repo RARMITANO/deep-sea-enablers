@@ -1,0 +1,21 @@
+company_name;ticker_yf;country;pillar;exposure_type;market_cap_bucket;short_description;seabed_mapping
+Kongsberg Gruppen;KOG.OL;Norway;Robots & drones;Diversified;Large Cap;AUV Hugin, systèmes de navigation et cartographie multifaisceaux;Oui
+Oceaneering International;OII;United States;Robots & drones;Diversified;Mid Cap;Leader mondial des ROV de travail offshore;Non
+Saab AB;SAAB-B.ST;Sweden;Robots & drones;Diversified;Large Cap;ROV Seaeye (via Saab Seaeye), défense par ailleurs;Non
+Exail Technologies;EXA.PA;France;Robots & drones;Diversified;Small Cap;Drones sous-marins, navigation inertielle et sonars de cartographie;Oui
+DOF Group;DOFG.OL;Norway;Robots & drones;Diversified;Mid Cap;Navires subsea avec flotte de ROV pour inspection et maintenance;Non
+Fugro;FUR.AS;Netherlands;Capteurs & données;Pure Play;Mid Cap;Données géospatiales marines, cartographie, inspection des fonds;Oui
+Norbit;NORBT.OL;Norway;Capteurs & données;Diversified;Small Cap;Sonars multifaisceaux et capteurs océanographiques (division Oceans);Oui
+Thales;HO.PA;France;Capteurs & données;Diversified;Large Cap;Sonars et acoustique sous-marine, surveillance maritime;Non
+Teledyne Technologies;TDY;United States;Capteurs & données;Diversified;Large Cap;Teledyne Marine : sonars, imagerie, bathymétrie et capteurs;Oui
+TGS;TGS.OL;Norway;Capteurs & données;Diversified;Mid Cap;Données géophysiques du sous-sol marin (forte part pétrole et gaz);Oui
+Kraken Robotics;PNG.V;Canada;Capteurs & données;Pure Play;Small Cap;Sonars à ouverture synthétique (SAS) haute résolution et batteries subsea;Oui
+Hexagon AB;HEXA-B.ST;Sweden;Capteurs & données;Diversified;Large Cap;LiDAR bathymétrique (Leica Geosystems) et logiciels hydrographiques;Oui
+Prysmian;PRY.MI;Italy;Infrastructures marines;Diversified;Large Cap;Câbles sous-marins énergie et télécoms;Non
+Nexans;NEX.PA;France;Infrastructures marines;Diversified;Mid Cap;Câbles sous-marins haute tension et interconnexions;Non
+NKT;NKT.CO;Denmark;Infrastructures marines;Diversified;Mid Cap;Câbles haute tension sous-marins pour éolien offshore;Non
+Ørsted;ORSTED.CO;Denmark;Infrastructures marines;Pure Play;Large Cap;Leader mondial des parcs éoliens offshore et infrastructures marines;Non
+NEC Corporation;6701.T;Japan;Infrastructures marines;Diversified;Large Cap;Systèmes de câbles sous-marins télécoms;Non
+The Metals Company;TMC;Canada;Extraction minière (Mining);Pure Play;Small Cap;Extraction de nodules polymétalliques en eaux profondes (zone Clarion-Clipperton);Non
+Odyssey Marine Exploration;OMEX;United States;Extraction minière (Mining);Pure Play;Small Cap;Exploration et développement de gisements minéraux sous-marins;Non
+Green Minerals;GEM.OL;Norway;Extraction minière (Mining);Pure Play;Small Cap;Exploration minière sous-marine de terres rares et sulfures en Norvège;Non

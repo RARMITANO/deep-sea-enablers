@@ -1,0 +1,66 @@
+{
+  "archetypes": [
+    {
+      "name": "AUV/ROV Robotics Scale-up",
+      "pillar": "Robots & drones",
+      "revenue_m_eur": 40,
+      "ebitda_margin_pct": 14,
+      "annual_growth_base_pct": 12,
+      "funding_need_m_eur": 15,
+      "ev_ebitda_entry": 10,
+      "risk_profile": "Élevé : technologie et dépendance aux contrats offshore"
+    },
+    {
+      "name": "Marine Sensors & Data SME",
+      "pillar": "Capteurs & données",
+      "revenue_m_eur": 25,
+      "ebitda_margin_pct": 18,
+      "annual_growth_base_pct": 15,
+      "funding_need_m_eur": 10,
+      "ev_ebitda_entry": 11,
+      "risk_profile": "Moyen : récurrence des revenus, concentration clients"
+    },
+    {
+      "name": "Subsea Cable & Installation Player",
+      "pillar": "Infrastructures marines",
+      "revenue_m_eur": 120,
+      "ebitda_margin_pct": 20,
+      "annual_growth_base_pct": 8,
+      "funding_need_m_eur": 60,
+      "ev_ebitda_entry": 9,
+      "risk_profile": "Moyen : capex lourd, contrats long terme"
+    }
+  ],
+  "instruments": {
+    "private_equity": {
+      "horizon_years": 5,
+      "avg_dilution_pct": 22,
+      "target_exit_multiple": 10
+    },
+    "convertible_bond": {
+      "annual_coupon_pct": 4.5,
+      "conversion_premium_pct": 30,
+      "maturity_years": 5,
+      "recovery_rate_pct": 40
+    },
+    "private_debt_infra": {
+      "annual_interest_rate_pct": 7.0,
+      "maturity_years": 7,
+      "max_debt_ebitda": 4.0
+    }
+  },
+  "regulatory_scenarios": {
+    "statu_quo": {
+      "growth_multiplier": 1.0,
+      "exit_multiple_impact": 0.0
+    },
+    "assouplissement_encadre": {
+      "growth_multiplier": 1.15,
+      "exit_multiple_impact": 0.5
+    },
+    "acceleration_souveraine": {
+      "growth_multiplier": 1.35,
+      "exit_multiple_impact": 1.5
+    }
+  }
+}
