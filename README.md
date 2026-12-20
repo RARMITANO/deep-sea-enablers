@@ -2,7 +2,7 @@
 
 Application interactive Python / Streamlit dédiée à l'analyse d'investissement sur la thématique des **grands fonds marins** (robotique autonome AUV/ROV, cartographie Seabed 2030, défense sous-marine et infrastructures câblées), avec un filtre ESG d'exclusion par défaut du *Deep-Sea Mining*.
 
-🔗 **Accès à l'application en direct :** *(colle ton lien Streamlit ici après le déploiement)*
+🔗 **Accès à l'application en direct :** https://deep-sea-enablers-raphael-armitano.streamlit.app/
 
 ## Fonctionnalités clés
 - **Synthèse exécutive & Veille live :** Chiffres clés (Seabed 2030, TeleGeography), architecture des 3 piliers, contre-thèse (*Bear Case*) et flux d'actualités sectorielles en direct.
