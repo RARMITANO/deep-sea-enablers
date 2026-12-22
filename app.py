@@ -874,29 +874,39 @@ with tab0:
     )
 
     t0_1, t0_2, t0_3 = st.columns(3)
+
     with t0_1:
         with st.container(border=True):
-            st.markdown("#### 1️⃣ Le Constat")
+            st.markdown("#### 1️⃣ Constat & Création de valeur")
             st.markdown(
-                "L'économie mondiale repose sur des **infrastructures sous-marines critiques** (câbles internet, "
-                "interconnexions HVDC, éolien offshore) posées sur des fonds à plus de **70 % non cartographiés** "
-                "et exposés aux risques de sabotage."
+                "L'économie mondiale dépend d'**infrastructures sous-marines critiques** "
+                "(câbles internet, interconnexions HVDC, éolien offshore) posées sur des fonds "
+                "à **plus de 70 % non cartographiés**. Dans les années à venir, la valeur se "
+                "concentrera sur la **robotique autonome (AUV/ROV)**, la **sécurisation contre "
+                "les sabotages**, la **maintenance prédictive** et la **donnée océanique** "
+                "(IA, cartographie haute résolution)."
             )
+
     with t0_2:
         with st.container(border=True):
             st.markdown("#### 2️⃣ Le Filtre ESG")
             st.markdown(
-                "**Exclusion par défaut du Deep-Sea Mining** (*TMC*, *OMEX*, *Green Minerals* — risque environnemental "
-                "et réglementaire majeur, désactivable dans l'onglet 2 pour comparer). Focus sur les "
-                "**« vendeurs de pelles et de pioches »** : drones, capteurs, défense et câbles."
+                "**Exclusion par défaut du Deep-Sea Mining** (*TMC, OMEX, Green Minerals* — "
+                "risque environnemental et réglementaire majeur, désactivable dans l'onglet 2 "
+                "pour comparer). Focus sur les « **vendeurs de pelles et de pioches** » : "
+                "drones, capteurs, défense navale et câbles, portés par des carnets de "
+                "commandes pluriannuels."
             )
+
     with t0_3:
         with st.container(border=True):
-            st.markdown("#### 3️⃣ La Double Exécution")
+            st.markdown("#### 3️⃣ Rôle de l'Europe & Exécution")
             st.markdown(
-                "Un accès **liquide coté** (17 valeurs Enablers + 3 extracteurs miniers optionnels en poche satellite 5–15 %) "
-                "complété par les **marchés privés européens** (PE, OCA privées / Mezzanine, Dette Infra) "
-                "pour financer 22 PME/ETI innovantes."
+                "Forte du **1er domaine maritime mondial** (ZEE + Outre-mer) et d'un leadership "
+                "industriel sur les câbles et la robotique, l'Europe joue sa **souveraineté "
+                "numérique, énergétique et de défense**. L'approche combine **actions cotées** "
+                "(17 *Enablers* + 3 *Mining* optionnels) et **marchés privés européens** "
+                "(PE, OCA, Dette Infra) pour financer 22 PME/ETI."
             )
 
     st.markdown("#### 🧭 Architecture de l'univers d'investissement")
